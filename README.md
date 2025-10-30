@@ -2,7 +2,7 @@
 
 A very simple game where a player moves the ball to avoid obstacles.
 
-It is completly written in javascript using Phaser 3.
+It is a completly written in javascrip web abb using Phaser 3 library .
 
 You can find it at https://dobrovv.github.io/PingTheGame/dist
 
