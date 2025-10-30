@@ -1,3 +1,11 @@
+# Ping - the game
+
+A very simple game where a player moves the ball to avoid obstacles.
+
+It is completly written in javascript using Phaser 3.
+
+You can find it at https://dobrovv.github.io/PingTheGame/dist
+
 # Phaser Vite Template
 
 This is a Phaser 3 project template that uses Vite for bundling. It supports hot-reloading for quick development workflow and includes scripts to generate production-ready builds.
