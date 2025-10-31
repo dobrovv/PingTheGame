@@ -1,10 +1,11 @@
 # Ping - the game
 
-A very simple game where a player moves the ball to avoid obstacles.
+A simple game where a player moves the ball to avoid obstacles.
 
-It is a completly written in javascrip web abb using Phaser 3 library .
+It is written in javascript with Phaser 3 library.
 
 You can find it at https://dobrovv.github.io/PingTheGame/dist
+
 
 # Phaser Vite Template
 
